@@ -7,6 +7,9 @@ hal_server_domain(hal_uwb_vendor_default, hal_uwb)
 binder_call(hal_uwb_vendor_default, servicemanager)
 binder_call(hal_uwb_vendor_default, system_server)
 
+get_prop(hal_uwb, vendor_uwb_prop)
+get_prop(hal_uwb_vendor_default, vendor_uwb_prop)
+
 init_daemon_domain(hal_uwb_vendor_default)
 
 allow hal_uwb_vendor_default uci_device:chr_file rw_file_perms;

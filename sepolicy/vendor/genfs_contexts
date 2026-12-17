@@ -15,9 +15,11 @@ genfscon debugfs /gvotables u:object_r:vendor_votable_debugfs:s0
 genfscon debugfs /max77779fg u:object_r:vendor_maxfg_debugfs:s0
 genfscon debugfs /page_pinner u:object_r:vendor_page_pinner_debugfs:s0
 genfscon debugfs /pm_genpd/pm_genpd_summary u:object_r:vendor_pm_genpd_debugfs:s0
+genfscon debugfs /tracing/instances/pixel u:object_r:debugfs_pixel_tracing:s0
 genfscon debugfs /usb u:object_r:vendor_usb_debugfs:s0
 genfscon proc /bluetooth/sleep/btwake u:object_r:proc_bluetooth_writable:s0
 genfscon proc /bluetooth/sleep/btwrite u:object_r:proc_bluetooth_writable:s0
+genfscon proc /bluetooth/sleep/ccc_lock u:object_r:proc_bluetooth_writable:s0
 genfscon proc /bluetooth/sleep/lpm u:object_r:proc_bluetooth_writable:s0
 genfscon proc /bluetooth/sleep/wakelock_ctrl u:object_r:proc_bluetooth_writable:s0
 genfscon proc /bluetooth/timesync u:object_r:proc_bluetooth_writable:s0
@@ -442,6 +444,7 @@ genfscon sysfs /devices/platform/gs_domain_idle/power-domain-cluster-2-state-0/m
 genfscon sysfs /devices/platform/gsw_freq/devfreq/gsw_freq/cur_freq u:object_r:sysfs_devfreq_cur:s0
 genfscon sysfs /devices/platform/gsw_freq/devfreq/gsw_freq/vote_manager/powerhint_min_freq u:object_r:sysfs_fabric:s0
 genfscon sysfs /devices/platform/gvdu u:object_r:sysfs_vdu:s0
+genfscon sysfs /devices/platform/gvdu/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/gxp_ganymede/sscoredump/sscd_gxp_ganymede/report_count u:object_r:sysfs_sscoredump_subsystem_report_count:s0
 genfscon sysfs /devices/platform/inftcu_freq/devfreq/inftcu_freq/vote_manager/powerhint_min_freq u:object_r:sysfs_fabric:s0
 genfscon sysfs /devices/platform/irm_gmc_freq/devfreq/irm_gmc_freq/cur_freq u:object_r:sysfs_devfreq_cur:s0
@@ -607,4 +610,5 @@ genfscon tracefs /instances/i2c_google/trace u:object_r:tracefs_instances_interr
 genfscon tracefs /instances/i3c_master/trace u:object_r:tracefs_instances_interrupts:s0
 genfscon tracefs /instances/irq_gia_google/trace u:object_r:tracefs_instances_interrupts:s0
 genfscon tracefs /instances/pinctrl_google/trace u:object_r:tracefs_instances_interrupts:s0
+genfscon tracefs /instances/pixel u:object_r:debugfs_pixel_tracing:s0
 genfscon tracefs /instances/spi_dw_mmio/trace u:object_r:tracefs_instances_interrupts:s0
