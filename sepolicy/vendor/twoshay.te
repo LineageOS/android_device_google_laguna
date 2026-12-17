@@ -20,6 +20,8 @@ binder_use(twoshay)
 
 init_daemon_domain(twoshay)
 
+set_prop(twoshay, vendor_twoshay_prop)
+
 unix_socket_connect(twoshay, chre, hal_contexthub_default)
 
 allow twoshay dumpstate:fd use;
