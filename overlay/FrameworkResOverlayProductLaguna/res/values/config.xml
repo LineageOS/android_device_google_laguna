@@ -82,6 +82,7 @@
         <item>en.haoplay.and.rm</item>
         <item>com.netease.g108na</item>
         <item>com.nianticlabs.pokemongo</item>
+        <item>com.pid.caravansandwitch</item>
     </string-array>
 
     <!-- Maximum number of active tasks on a given Desktop Windowing session. Set to 0 for unlimited. -->

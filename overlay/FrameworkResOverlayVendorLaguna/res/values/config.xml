@@ -670,7 +670,8 @@
         <item>/system_ext/priv-app/SystemUI/SystemUI.apk</item>
     </string-array>
 
-    <!-- Enable Zram writeback feature to allow unused pages in zram be written to flash. -->
+    <!-- Enable Zram writeback feature to allow unused pages in zram be written to flash.
+         This toggle is for the per-page idle page writeback feature. -->
     <bool name="config_zramWriteback">true</bool>
 
     <!-- Whether cbrs is supported on the device or not -->
@@ -759,8 +760,8 @@
          1) Contain at least two entries
          2) Be the same length as config_displayWhiteBalanceLowLightAmbientBiases. -->
     <array name="config_displayWhiteBalanceLowLightAmbientBrightnesses">
-        <item>3.0</item>
         <item>10.0</item>
+        <item>20.0</item>
     </array>
 
     <!-- See DisplayWhiteBalanceController.
@@ -774,8 +775,8 @@
          1) Contain at least two entries
          2) Be the same length as config_displayWhiteBalanceLowLightAmbientBiasesStrong. -->
     <array name="config_displayWhiteBalanceLowLightAmbientBrightnessesStrong">
-        <item>3.0</item>
         <item>10.0</item>
+        <item>20.0</item>
     </array>
 
     <!-- See DisplayWhiteBalanceController.

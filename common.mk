@@ -354,7 +354,6 @@ PRODUCT_PACKAGES += \
     PixelConfigOverlayCommon \
     PixelConnectivityOverlay2025 \
     PixelDisplayServiceOverlayProductLaguna \
-    PixelNfcOverlayCommon \
     PixelNfcOverlayLaguna \
     PixelTetheringOverlay2021 \
     PixelWifiOverlay2025Laguna \
@@ -367,8 +366,7 @@ PRODUCT_PACKAGES += \
     SystemUIGoogleOverlayVendorLaguna \
     TeleServiceOverlayProductLaguna \
     TeleServiceOverlayVendorLaguna \
-    TelephonyProviderOverlayProductLaguna \
-    TerminalOverlay
+    TelephonyProviderOverlayProductLaguna
 
 PRODUCT_PACKAGES += \
     FrameworkResOverlayLineageLaguna \
