@@ -23,6 +23,8 @@ BOARD_BOOTCONFIG += \
     androidboot.boot_devices=3c400000.ufs
 
 BOARD_KERNEL_CMDLINE += \
+    workqueue.power_efficient=1 \
+    f2fs.num_compress_pages=128 \
     fips140.load_sequential=1 \
     vh_sched.load_sequential=1 \
     spmi_smartdv.load_sequential=1 \
@@ -30,6 +32,8 @@ BOARD_KERNEL_CMDLINE += \
     max77779_pmic.load_sequential=1 \
     max77779_pmic_spmi.load_sequential=1 \
     max77779_pmic_pinctrl.load_sequential=1 \
+    binder.impl=rust \
+    samsung_dma_heap.gcma_skip_heaps=gcma_camera_internal \
     dyndbg=\"func alloc_contig_dump_pages +p\" \
     cma_sysfs.experimental=Y \
     cgroup.memory=nokmem \
@@ -47,7 +51,7 @@ BOARD_KERNEL_CMDLINE += \
     kasan=off \
     at24.write_timeout=100 \
     log_buf_len=1024K \
-    android_arch_task_struct_size=512
+    android_arch_task_struct_size=784
 
 TARGET_NO_BOOTLOADER := true
 BOARD_PREBUILT_BOOTIMAGE := $(wildcard $(TARGET_KERNEL_DIR)/boot.img)
